@@ -63,6 +63,9 @@ services:
       ACTUAL_PASSWORD: "your-actual-server-password"
       ACTUAL_SYNC_ID: "your-budget-sync-id"
       ACTUAL_DATA_DIR: /data
+      #Monzo >>
+      PREFIX_MONZO: MONZ
+      ACTUAL_ACCOUNT_NAME_MONZO: "your-monzo-account-name"
       #Bankinter >>
       PREFIX_BANKINTER: BANK
       ACTUAL_ACCOUNT_NAME_BANKINTER: "your-bankinter-account-name"
